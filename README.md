@@ -1,30 +1,22 @@
-<h1 align="center">Hi, I'm Alexandru Enea 👋</h1>
+# Hi, I'm Alexandru Enea
 
-<p align="center">
-  <a href="https://github.com/Al3xx38">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=CS+student+%40+University+of+Bucharest;Backend-focused+full-stack+developer;Building+secure+data+pipelines" alt="Typing SVG" />
-  </a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3000&pause=1000&color=60A5FA&vCenter=true&width=600&lines=CS+student+%40+University+of+Bucharest;Backend-focused+full-stack+developer;Building+secure+data+pipelines)](https://github.com/Al3xx38)
 
-<p align="center">
-  <a href="https://linkedin.com/in/Alexandru-Enea"><img src="https://img.shields.io/badge/-Alexandru_Enea-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/alexenea.20"><img src="https://img.shields.io/badge/-@alexenea.20-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/-Alexandru_Enea-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/Alexandru-Enea)
+[![Instagram](https://img.shields.io/badge/-@alexenea.20-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/alexenea.20)
 
 ---
 
-## 👨‍💻 About Me
-
+## About Me
 I'm a first-year **Computer Science** student at the **University of Bucharest** (2026 – 2029). I focus on **backend engineering** and build full-stack projects around it, especially data pipelines, APIs and security.
 
-- 🔭 **Currently building:** ReAct, a SIEM-style log analysis platform
-- 🔐 **Currently learning:** MFA and API-key onboarding, deeper RBAC design
-- 🤝 **Volunteering:** Management & Fundraising at **ASMI** (Association of Mathematics and Informatics Students)
-- 🎹 **Off the keyboard:** piano, anime, gym and basketball
+- **Currently building:** ReAct, a SIEM-style log analysis platform
+- **Volunteering:** Management & Fundraising at **ASMI** (Association of Mathematics and Informatics Students)
+- **Hobbies:** piano, anime, gym and basketball
 
 ---
 
-## 🚀 Featured Project
+## Featured Project
 
 ### ReAct: Real-time Event Analysis & Collection Tool
 *2026 – Present · Team of 2*
@@ -50,7 +42,7 @@ A full-stack SIEM platform. Endpoint agents ship raw logs to the backend, which 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
@@ -86,13 +78,4 @@ A full-stack SIEM platform. Endpoint agents ship raw logs to the backend, which 
 **AI-Assisted Development**  
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
-I use **Claude Code** in my daily workflow to explore unfamiliar code, speed up refactors and review changes. I steer it with project-level `CLAUDE.md` files, custom skills and hooks, and I always verify its output by running the code.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Al3xx38&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Al3xx38&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
+I use **Claude Code** in my daily workflow to explore unfamiliar code, speed up refactors and review changes. I steer it with project-level `CLAUDE.md` files, custom skills and hooks, and I always verify its output by running the code.  
