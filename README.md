@@ -6,11 +6,9 @@
 ---
 
 ## About
-First-year Computer Science student at the **University of Bucharest** (2026 – 2029), focused on **backend engineering**. I build full-stack projects around that core, and I'm currently developing a SIEM-style log analysis platform.
+First-year Computer Science student at the **University of Bucharest** (2026 – 2029), focused on **backend engineering**: data pipelines, APIs and application security. I build full-stack projects around that core, and I'm currently developing a SIEM-style log analysis platform.
 
 Outside coursework, I handle management and fundraising for **ASMI** (Association of Mathematics and Informatics Students).
-
----
 
 ## Featured Project
 
@@ -26,8 +24,6 @@ A full-stack, SIEM-style platform for log analysis. Endpoint agents ship raw log
 | **Auth & security** | Role-based access control with four roles (admin, L1 analyst, L2 analyst, engineer); MFA and API-key onboarding in progress |
 | **Desktop client** | Cross-platform analyst application using **Tauri, React and TypeScript** |
 | **Deployment** | Single-command local environment with **Docker Compose** |
-
----
 
 ## Tech Stack
 
@@ -62,12 +58,8 @@ A full-stack, SIEM-style platform for log analysis. Endpoint agents ship raw log
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
----
-
 ## AI-Assisted Development
 I use **Claude Code** daily to explore unfamiliar codebases, accelerate refactors and review changes. I guide it with project-level `CLAUDE.md` files, custom skills and hooks, and I validate every change by running the code.
-
----
 
 ## Beyond Code
 Piano, basketball, gym and anime.
