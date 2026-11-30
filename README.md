@@ -54,6 +54,5 @@ A full-stack, SIEM-style platform for log analysis. Endpoint agents ship raw log
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-## AI-Assisted Development
-I use **Claude Code** daily to explore unfamiliar codebases, accelerate refactors and review changes. I guide it with project-level `CLAUDE.md` files, custom skills and hooks, and I validate every change by running the code.
-
+**AI-Assisted Development**  
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
