@@ -4,7 +4,7 @@
 ## About
 First-year Computer Science student at the **University of Bucharest** (2026 – 2029), focused on **backend engineering**. I build full-stack projects around that core, and I'm currently developing a SIEM-style log analysis platform.
 
-Outside coursework, I handle management and fundraising for **ASMI** (Association of Mathematics and Informatics Students).
+Outside coursework, I volunteer with the Management and Fundraising departments at ASMI (Association of Mathematics and Informatics Students), supporting the organization of student initiatives and events.
 
 ## Featured Project
 
