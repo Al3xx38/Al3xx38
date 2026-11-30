@@ -1,6 +1,4 @@
 # Alexandru Enea
-**Backend Engineer in training · Computer Science @ University of Bucharest**
-
 ## About
 First-year Computer Science student at the **University of Bucharest** (2026 – 2029), focused on **backend engineering**. I build full-stack projects around that core, and I'm currently developing a SIEM-style log analysis platform.
 
