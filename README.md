@@ -1,10 +1,6 @@
 # Alexandru Enea
 **Backend Engineer in training · Computer Science @ University of Bucharest**
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/Alexandru-Enea)
-
----
-
 ## About
 First-year Computer Science student at the **University of Bucharest** (2026 – 2029), focused on **backend engineering**: data pipelines, APIs and application security. I build full-stack projects around that core, and I'm currently developing a SIEM-style log analysis platform.
 
@@ -60,4 +56,7 @@ A full-stack, SIEM-style platform for log analysis. Endpoint agents ship raw log
 
 ## AI-Assisted Development
 I use **Claude Code** daily to explore unfamiliar codebases, accelerate refactors and review changes. I guide it with project-level `CLAUDE.md` files, custom skills and hooks, and I validate every change by running the code.
+
+## Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandru_Enea-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Alexandru-Enea)
 
