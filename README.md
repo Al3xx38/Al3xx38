@@ -1,8 +1,10 @@
 # Alexandru Enea
+**CS Student @ University of Bucharest | Backend Developer**
+
 ## About
 First-year Computer Science student at the **University of Bucharest** (2026 – 2029), focused on **backend engineering**. I build full-stack projects around that core, and I'm currently developing a SIEM-style log analysis platform.
 
-Outside coursework, I volunteer with the Management and Fundraising departments at ASMI (Association of Mathematics and Informatics Students), supporting the organization of student initiatives and events.
+Outside coursework, I volunteer with the Management and Fundraising departments at **ASMI** (Association of Mathematics and Informatics Students), supporting the organization of student initiatives and events.
 
 ## Featured Project
 
@@ -57,4 +59,3 @@ I use **Claude Code** daily to explore unfamiliar codebases, accelerate refactor
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandru_Enea-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Alexandru-Enea)
-
