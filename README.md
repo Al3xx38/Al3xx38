@@ -1,9 +1,6 @@
 # Hi, I'm Alexandru Enea
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=3000&pause=1000&color=60A5FA&vCenter=true&width=600&lines=CS+student+%40+University+of+Bucharest;Backend-focused+full-stack+developer;Building+secure+data+pipelines)](https://github.com/Al3xx38)
-
-[![LinkedIn](https://img.shields.io/badge/-Alexandru_Enea-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/Alexandru-Enea)
-[![Instagram](https://img.shields.io/badge/-@alexenea.20-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/alexenea.20)
+![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/Alexandru-Enea)
+[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/alexenea.20)
 
 ---
 
